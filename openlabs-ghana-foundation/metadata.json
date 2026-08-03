@@ -1,0 +1,6 @@
+{
+  "name": "OpenLabs Ghana Foundation",
+  "description": "Empowering Ghana's Youth Through Digital Skills, Innovation, and Community Development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
